@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'AllExcludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'TidyMac_39E693B38E4887B2_PackageProduct' in project 'TidyMac'
+Target 'TidyMac_39E693B38E4887B2_PackageProduct' in project 'TidyMac' (no dependencies)

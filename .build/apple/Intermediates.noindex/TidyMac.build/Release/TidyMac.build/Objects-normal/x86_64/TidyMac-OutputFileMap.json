@@ -1,0 +1,21 @@
+{
+  "" : {
+    "const-values" : "/Users/justinbean/Projects/TidyMac/.build/apple/Intermediates.noindex/TidyMac.build/Release/TidyMac.build/Objects-normal/x86_64/TidyMac-primary.swiftconstvalues",
+    "dependencies" : "/Users/justinbean/Projects/TidyMac/.build/apple/Intermediates.noindex/TidyMac.build/Release/TidyMac.build/Objects-normal/x86_64/TidyMac-primary.d",
+    "diagnostics" : "/Users/justinbean/Projects/TidyMac/.build/apple/Intermediates.noindex/TidyMac.build/Release/TidyMac.build/Objects-normal/x86_64/TidyMac-primary.dia",
+    "emit-module-dependencies" : "/Users/justinbean/Projects/TidyMac/.build/apple/Intermediates.noindex/TidyMac.build/Release/TidyMac.build/Objects-normal/x86_64/TidyMac-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/justinbean/Projects/TidyMac/.build/apple/Intermediates.noindex/TidyMac.build/Release/TidyMac.build/Objects-normal/x86_64/TidyMac-primary-emit-module.dia",
+    "pch" : "/Users/justinbean/Projects/TidyMac/.build/apple/Intermediates.noindex/TidyMac.build/Release/TidyMac.build/Objects-normal/x86_64/TidyMac-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/justinbean/Projects/TidyMac/.build/apple/Intermediates.noindex/TidyMac.build/Release/TidyMac.build/Objects-normal/x86_64/TidyMac-primary.swiftdeps"
+  },
+  "/Users/justinbean/Projects/TidyMac/Sources/TidyMac/App.swift" : {
+    "index-unit-output-path" : "/TidyMac.build/Release/TidyMac.build/Objects-normal/x86_64/App.o",
+    "llvm-bc" : "/Users/justinbean/Projects/TidyMac/.build/apple/Intermediates.noindex/TidyMac.build/Release/TidyMac.build/Objects-normal/x86_64/App.bc",
+    "object" : "/Users/justinbean/Projects/TidyMac/.build/apple/Intermediates.noindex/TidyMac.build/Release/TidyMac.build/Objects-normal/x86_64/App.o"
+  },
+  "/Users/justinbean/Projects/TidyMac/Sources/TidyMac/Scanner.swift" : {
+    "index-unit-output-path" : "/TidyMac.build/Release/TidyMac.build/Objects-normal/x86_64/Scanner.o",
+    "llvm-bc" : "/Users/justinbean/Projects/TidyMac/.build/apple/Intermediates.noindex/TidyMac.build/Release/TidyMac.build/Objects-normal/x86_64/Scanner.bc",
+    "object" : "/Users/justinbean/Projects/TidyMac/.build/apple/Intermediates.noindex/TidyMac.build/Release/TidyMac.build/Objects-normal/x86_64/Scanner.o"
+  }
+}
